@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counterfoil privacy policy</title>
+<meta name="description" content="What the Counterfoil app for Jira Service Management reads, writes and keeps.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <a class="mark" href="./">Counterfoil</a>
+  <h1>Privacy policy</h1>
+  <p class="dated">Last updated 17 December 2026</p>
+</header>
+
+<p>Counterfoil is a Forge app for Jira Service Management, made by Samuel Aleonomoh. It runs entirely on Atlassian's Forge platform. This page says what it reads, what it writes, and what it keeps.</p>
+
+<h2>What it reads</h2>
+<ul>
+  <li><strong>Tickets in your service projects:</strong> the summary, description, created time, reporter, and the request form's fields, to work out the Central Bank of Nigeria refund deadline for a "debited, not credited" complaint.</li>
+  <li><strong>Public comments on those tickets,</strong> to check the dates the support team has already promised the customer.</li>
+  <li><strong>Your site's field list and your service desk's request types,</strong> to find the request form's fields and to raise the sample complaints.</li>
+</ul>
+<p>When a person opens the slip, the Counterfoil page or the Rovo agent, the app reads as that person, so it sees only tickets they can already open. The hourly check reads open tickets as the app.</p>
+
+<h2>What it writes, and when</h2>
+<p>All of it goes into your own Jira site:</p>
+<ul>
+  <li><strong>The due date,</strong> when a person clicks <em>Set due date</em>, and only if the field is empty.</li>
+  <li><strong>An internal note</strong> that customers can't see, when a person clicks <em>Add internal note</em>, and from the hourly check when a ticket starts running out and when it goes overdue.</li>
+  <li><strong>A public reply,</strong> only when a person clicks <em>Approve reply</em>.</li>
+  <li><strong>Four sample tickets,</strong> marked as made up, only when a person clicks <em>Raise 4 sample complaints</em>.</li>
+</ul>
+<p>The Rovo agent's actions only read.</p>
+
+<h2>What it keeps</h2>
+<p>Nothing. Counterfoil has no database and uses no Forge storage. It doesn't copy ticket content anywhere.</p>
+
+<h2>Where data goes</h2>
+<p>Nowhere outside Atlassian. The app makes no calls to any other service, and its manifest allows none. Atlassian hosts and runs it under <a href="https://www.atlassian.com/legal/privacy-policy">Atlassian's own privacy policy</a>.</p>
+
+<h2>Logs</h2>
+<p>The hourly check writes one line per run to the app's Forge log: how many tickets it checked, and the keys of the tickets it posted a note on or skipped. No ticket text, names or amounts. Atlassian keeps Forge logs, and the app's developer can read them.</p>
+
+<h2>Rovo</h2>
+<p>If you use the Counterfoil agent in Rovo chat, your question and the agent's answer are handled by Rovo under Atlassian's terms. The agent reads the ticket itself, by its key. The app sends no ticket text to any model outside Atlassian.</p>
+
+<h2>Removing it</h2>
+<p>Uninstall the app from your site. The due dates, notes and replies it wrote stay on your tickets, like any other edit; delete them in Jira if you want them gone.</p>
+
+<h2>Contact</h2>
+<p>See the <a href="support.html">support page</a>.</p>
+
+<footer>
+  <a href="./">Counterfoil</a><a href="support.html">Support</a>
+</footer>
+</main>
+</body>
+</html>

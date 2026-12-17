@@ -1,0 +1,41 @@
+/* Counterfoil's pages outside Jira: slip cream, carbon-blue ink (DESIGN.md).
+   Fonts are named, not loaded: nothing on these pages calls another server. */
+:root {
+  --paper: oklch(0.968 0.014 92);
+  --ink: oklch(0.24 0.02 260);
+  --ink-soft: oklch(0.42 0.02 260);
+  --brand: oklch(0.44 0.13 264);
+  --rule: oklch(0.82 0.02 92);
+  --label: 'Archivo Narrow', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --value: 'Courier Prime', 'Courier New', Courier, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: oklch(0.2 0.01 260);
+    --ink: oklch(0.93 0.012 92);
+    --ink-soft: oklch(0.76 0.012 92);
+    --brand: oklch(0.76 0.1 264);
+    --rule: oklch(0.36 0.015 260);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 var(--label);
+}
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 16px 4rem; }
+header { border-bottom: 1px dashed var(--rule); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.mark { font: 600 0.85rem/1 var(--label); letter-spacing: 0.08em; text-transform: uppercase; color: var(--brand); text-decoration: none; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0.6rem 0 0.3rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.4rem; }
+p, li { max-width: 62ch; }
+ul { padding-left: 1.2rem; }
+li + li { margin-top: 0.35rem; }
+.dated, .value { font-family: var(--value); color: var(--brand); }
+.dated { font-size: 0.9rem; margin: 0; }
+a { color: var(--brand); text-underline-offset: 0.15em; }
+footer { margin-top: 3rem; border-top: 1px dashed var(--rule); padding-top: 1rem; color: var(--ink-soft); font-size: 0.9rem; }
+footer a { margin-right: 1rem; }
